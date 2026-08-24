@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Segurança</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="security-box">
+            <div class="icon">🔐</div>
+
+            <h1>Sistema de Segurança</h1>
+            <p>Digite seu código de acesso</p>
+
+            <input
+                type="password"
+                id="codigo"
+                placeholder="Código de acesso"
+            >
+
+            <button onclick="verificarCodigo()">ENTRAR</button>
+
+            <p id="mensagem"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
